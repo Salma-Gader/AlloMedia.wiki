@@ -1,4 +1,0 @@
-# QDFGY
-qsdfg
-# DFG
-QSDB
